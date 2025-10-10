@@ -1,0 +1,24 @@
+# Keil build outputs
+**/Objects/
+**/Listings/
+**/*.axf
+**/*.elf
+**/*.hex
+**/*.bin
+**/*.map
+**/*.d
+**/*.dep
+**/*.lst
+
+# Keil user/machine files
+**/*.uvopt
+**/*.uvoptx
+**/*.uvgui.*
+**/*.uvguix.*
+
+# RTE auto-gen subfolders
+**/RTE/_*/
+
+# OS clutter
+.DS_Store
+Thumbs.db
