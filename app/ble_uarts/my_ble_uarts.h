@@ -17,6 +17,7 @@
 #include "ble.h"
 #include "ble_srv_common.h"
 #include "nrf_sdh_ble.h"
+#include "ble_gatts.h"
 #ifdef __cplusplus
 extern "C" {
 #endif
