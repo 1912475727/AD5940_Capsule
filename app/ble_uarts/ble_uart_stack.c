@@ -1,5 +1,5 @@
 #include "ble_uart_stack.h"
-
+#include "ble_gap.h"
 
 // BLE UART and other instances
 BLE_UARTS_DEF(m_uarts);                 // UART service instance

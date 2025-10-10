@@ -17,12 +17,9 @@
 ** Descriptions      : BLE UART Service Example. Application based on the Nordic UART Profile.
 **                   : Sending float arrays in chunks, handling notify-confirm mechanism.
 **---------------------------------------------------------------------------------------------------*/
-
-
-
 // Standard C libraries
-#include <stdbool.h>
 #include <stdint.h>
+#include <stdbool.h>
 #include <string.h>
 #include <stdio.h>
 // Log functionality initialization
@@ -36,8 +33,6 @@
 #include "nrf_pwr_mgmt.h"
 // BLE Uarts  services
 #include "ble_uart_stack.h"
-
-
 // Uarts
 #if defined (UART_PRESENT)
 #include "nrf_uart.h"
@@ -47,7 +42,6 @@
 #endif
 #include "app_uart.h"
 #include "nrf_delay.h"
-
 //include the drivers for IC
 #include "nrf_nvmc.h"
 #define UICR_NFCPINS_ADDR 0x1000120C
@@ -57,8 +51,7 @@
 
 //NRF delay
 #include "nrf_delay.h"
-
-
+// I did this just for testing githubworkflow
 
 // declaration of operational functions in AD5940Main.c
 void AD5940_init(void);
@@ -132,7 +125,7 @@ static void transmission_behavior()
         // empty the buffer
         uint16_t data_size = fifo_size();
         uint32_t temp_data[data_size];
-			  uint16_t index = 0;
+		uint16_t index = 0;
         while (!is_fifo_empty()) {
             uint32_t *data = dequeue_data_fifo();
             if (data != NULL) {
@@ -189,6 +182,9 @@ static void readout_behavior()
 }
 
 
+
+
+
 // create event queue
 typedef enum {
     POTENTIOSTAT_START = 1,
@@ -233,7 +229,6 @@ measurement_params_t measurement_params = {
     .Vbias = 300.0f, // Example bias voltage
     .tia_option = 10 // Example TIA option
 };
-
 // ==========================================================================
 // Handle received data from the UART service
 void uarts_data_handler(ble_uarts_evt_t * p_evt)
